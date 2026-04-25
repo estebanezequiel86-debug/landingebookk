@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manual de Prevención Integral — Info Sana Instituto</title>
+<meta name="description" content="La herramienta que tu comunidad necesitaba. Manual práctico para abordar dinámicas de vulnerabilidad social.">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --gd:#0F4A32;--gm:#1A6B46;--gs:#2D8A5E;
+  --gl:#E6F4EE;--gx:#F2FAF6;
+  --am:#D4820A;--al:#FEF4E0;--av:#E8962A;
+  --cr:#FAF8F3;--ow:#F5F2EB;
+  --td:#1A1A18;--tm:#3D3D38;--ts:#6B6B64;--tu:#9A9A90;
+  --br:rgba(15,74,50,0.12);--bs:rgba(15,74,50,0.07);
+  --fs:Georgia,'Times New Roman',serif;
+  --fn:system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--fn);background:var(--cr);color:var(--td);line-height:1.7;-webkit-font-smoothing:antialiased}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:100;background:rgba(250,248,243,0.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--br);padding:0 5vw;display:flex;align-items:center;justify-content:space-between;height:62px}
+.nlogo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.nmark{width:36px;height:36px;border-radius:8px;background:var(--gd);display:flex;align-items:center;justify-content:center;font-family:var(--fs);font-weight:700;color:#fff;font-size:15px}
+.ntext{font-size:14px;font-weight:600;color:var(--td);line-height:1.2}
+.nsub{font-size:11px;color:var(--ts);font-weight:400}
+.nbtn{background:var(--gd);color:#fff;border:none;border-radius:8px;padding:10px 20px;font-family:var(--fn);font-size:13px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block;transition:background .18s}
+.nbtn:hover{background:var(--gm)}
+
+/* HERO */
+.hero-wrap{max-width:1160px;margin:0 auto;padding:72px 5vw 0;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+@media(max-width:760px){.hero-wrap{grid-template-columns:1fr;padding:48px 5vw 0;gap:36px}.hero-img{order:-1}}
+.eyebrow{display:inline-flex;align-items:center;gap:6px;background:var(--gl);color:var(--gd);font-size:12px;font-weight:600;padding:5px 14px;border-radius:100px;margin-bottom:20px;letter-spacing:.02em}
+.eyebrow-dot{width:6px;height:6px;border-radius:50%;background:var(--gs)}
+h1{font-family:var(--fs);font-size:clamp(1.9rem,3.8vw,2.9rem);font-weight:700;line-height:1.18;color:var(--td);margin-bottom:18px}
+h1 em{font-style:italic;color:var(--gm)}
+.hsub{font-size:17px;color:var(--tm);line-height:1.65;margin-bottom:30px;max-width:480px}
+.price-row{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
+.pold{font-size:15px;color:var(--tu);text-decoration:line-through}
+.pnew{font-family:var(--fs);font-size:2.4rem;font-weight:700;color:var(--gd);line-height:1}
+.plabel{font-size:12px;color:var(--ts);margin-bottom:22px}
+.plabel strong{color:var(--am);font-weight:600}
+.btn-p{display:inline-flex;align-items:center;gap:8px;background:var(--gd);color:#fff;font-family:var(--fn);font-size:16px;font-weight:600;padding:16px 32px;border-radius:12px;text-decoration:none;border:none;cursor:pointer;transition:background .18s,transform .14s;box-shadow:0 4px 16px rgba(15,74,50,0.25)}
+.btn-p:hover{background:var(--gm);transform:translateY(-2px)}
+.btn-s{display:inline-flex;align-items:center;gap:6px;color:var(--ts);font-size:14px;text-decoration:none;margin-top:14px;transition:color .18s}
+.btn-s:hover{color:var(--gd)}
+
+/* HERO CARD */
+.hero-img{display:flex;justify-content:center;position:relative;padding-bottom:40px}
+.cover-card{background:var(--gd);border-radius:24px;width:300px;height:400px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;box-shadow:0 20px 60px rgba(15,74,50,0.3)}
+.cover-card::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(255,255,255,0.03) 0,rgba(255,255,255,0.03) 1px,transparent 1px,transparent 12px)}
+.cover-inner{position:relative;z-index:1;text-align:center;padding:32px}
+.clogo{font-size:10px;color:rgba(255,255,255,0.5);letter-spacing:.12em;text-transform:uppercase;margin-bottom:22px}
+.cline{width:48px;height:1px;background:rgba(255,255,255,0.2);margin:0 auto 22px}
+.ctitle{font-family:var(--fs);font-size:20px;color:#fff;font-weight:700;line-height:1.3;margin-bottom:8px}
+.csub{font-size:12px;color:rgba(255,255,255,0.6);margin-bottom:30px}
+.cseal{width:60px;height:60px;border-radius:50%;border:1.5px solid rgba(255,255,255,0.25);margin:0 auto;display:flex;align-items:center;justify-content:center;font-size:11px;color:rgba(255,255,255,0.65);font-weight:500;text-align:center;line-height:1.3}
+.hbadge1{position:absolute;bottom:16px;right:-16px;background:#fff;border-radius:12px;padding:11px 15px;box-shadow:0 4px 20px rgba(0,0,0,0.12);font-size:12px;font-weight:600;color:var(--td);display:flex;align-items:center;gap:8px}
+.hbadge1-dot{width:8px;height:8px;border-radius:50%;background:var(--gs)}
+.hbadge2{position:absolute;top:16px;left:-16px;background:var(--al);border-radius:12px;padding:10px 14px;font-size:12px;color:var(--am);font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+@media(max-width:760px){.hbadge1,.hbadge2{display:none}}
+
+/* TRUST BAR */
+.trust{background:var(--gd);padding:16px 5vw;margin-top:60px}
+.trust-in{max-width:1160px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:32px;flex-wrap:wrap}
+.ti{display:flex;align-items:center;gap:8px;color:rgba(255,255,255,0.82);font-size:13px}
+.tsep{width:1px;height:18px;background:rgba(255,255,255,0.2)}
+@media(max-width:600px){.tsep{display:none}}
+
+/* SECTIONS */
+section{padding:72px 5vw}
+.si{max-width:1160px;margin:0 auto}
+.slabel{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gs);margin-bottom:10px}
+h2{font-family:var(--fs);font-size:clamp(1.6rem,3vw,2.1rem);font-weight:700;line-height:1.25;color:var(--td);margin-bottom:14px}
+.ssub{font-size:17px;color:var(--ts);max-width:540px;line-height:1.65;margin-bottom:44px}
+.bg-ow{background:var(--ow)}
+.bg-gd{background:var(--gd)}
+
+/* CONTENT GRID */
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.ccard{background:#fff;border-radius:12px;padding:24px;border:1px solid var(--br);transition:box-shadow .2s,transform .2s}
+.ccard:hover{box-shadow:0 8px 32px rgba(15,74,50,0.12);transform:translateY(-2px)}
+.cnum{font-size:11px;font-weight:600;color:var(--tu);letter-spacing:.08em;margin-bottom:10px}
+.ctitle2{font-family:var(--fs);font-size:17px;font-weight:600;color:var(--td);margin-bottom:8px;line-height:1.35}
+.cdesc{font-size:14px;color:var(--ts);line-height:1.6}
+.ctag{display:inline-block;margin-top:12px;background:var(--gl);color:var(--gd);font-size:11px;padding:3px 10px;border-radius:100px;font-weight:600}
+.cfoot{margin-top:28px;padding:18px 22px;background:var(--gl);border-radius:12px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.cfoot p{font-size:14px;color:var(--gd);flex:1;min-width:200px}
+
+/* WHO */
+.wgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.wcard{border:1px solid var(--br);border-radius:20px;padding:26px 22px;background:#fff}
+.wicon{width:44px;height:44px;border-radius:12px;background:var(--gl);margin-bottom:14px;display:flex;align-items:center;justify-content:center;font-size:20px}
+.wtitle{font-size:16px;font-weight:600;margin-bottom:8px;color:var(--td)}
+.wdesc{font-size:14px;color:var(--ts);line-height:1.6}
+.wq{margin-top:14px;padding-top:14px;border-top:1px solid var(--bs);font-size:13px;color:var(--gd);font-style:italic;font-family:var(--fs);line-height:1.5}
+
+/* TESTIMONIALS */
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.tcard{background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.12);border-radius:20px;padding:26px}
+.tstars{color:var(--av);font-size:14px;margin-bottom:14px}
+.ttext{font-family:var(--fs);font-size:16px;color:rgba(255,255,255,0.9);line-height:1.6;font-style:italic;margin-bottom:18px}
+.tauthor{display:flex;align-items:center;gap:12px}
+.tavatar{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,0.15);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:#fff;flex-shrink:0}
+.tname{font-size:13px;font-weight:600;color:#fff}
+.trole{font-size:12px;color:rgba(255,255,255,0.55)}
+.thead{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:36px;flex-wrap:wrap;gap:16px}
+.tstat{text-align:right;font-size:13px;color:rgba(255,255,255,0.55)}
+.tstat strong{display:block;font-family:var(--fs);font-size:2.2rem;color:#fff;font-weight:700;line-height:1;margin-bottom:4px}
+
+/* PRICING */
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+@media(max-width:760px){.pgrid{grid-template-columns:1fr}}
+.pcard{background:#fff;border-radius:24px;padding:36px;border:1px solid var(--br);box-shadow:0 8px 32px rgba(15,74,50,0.1)}
+.ptlabel{background:var(--al);color:var(--am);font-size:12px;font-weight:600;padding:6px 14px;border-radius:100px;display:inline-block;margin-bottom:22px}
+.pprow{display:flex;align-items:flex-end;gap:14px;margin-bottom:6px}
+.ppold{font-size:18px;color:var(--tu);text-decoration:line-through;padding-bottom:4px}
+.ppnew{font-family:var(--fs);font-size:3.4rem;font-weight:700;color:var(--gd);line-height:1}
+.ppinst{font-size:14px;color:var(--ts);margin-bottom:26px}
+.ppinst strong{color:var(--gm);font-weight:600}
+.pdiv{height:1px;background:var(--br);margin:22px 0}
+.prow{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--tm);padding:8px 0;border-bottom:1px solid var(--bs)}
+.prow:last-child{border-bottom:none}
+.pcheck{width:18px;height:18px;border-radius:50%;background:var(--gl);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:11px;color:var(--gm);font-weight:700}
+.btn-buy{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;background:var(--gd);color:#fff;font-family:var(--fn);font-size:17px;font-weight:600;padding:18px;border-radius:12px;border:none;cursor:pointer;text-decoration:none;transition:background .18s,transform .14s;box-shadow:0 4px 18px rgba(15,74,50,0.28);margin-top:4px}
+.btn-buy:hover{background:var(--gm);transform:translateY(-2px)}
+.mpnote{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:12px;font-size:12px;color:var(--tu)}
+.btn-wa{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;background:transparent;color:var(--tm);font-family:var(--fn);font-size:14px;padding:13px;border-radius:12px;border:1px solid var(--br);cursor:pointer;text-decoration:none;margin-top:10px;transition:background .18s,color .18s}
+.btn-wa:hover{background:var(--gl);color:var(--gd)}
+.pbens{}
+.brow{display:flex;gap:14px;align-items:flex-start;padding:18px 0;border-bottom:1px solid var(--br)}
+.brow:last-child{border-bottom:none}
+.bicon{width:42px;height:42px;border-radius:10px;background:var(--gl);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:18px}
+.btitle{font-size:14px;font-weight:600;color:var(--td);margin-bottom:4px}
+.bdesc{font-size:13px;color:var(--ts);line-height:1.5}
+
+/* CHECKOUT PLACEHOLDER */
+.chpl{background:var(--al);border:1.5px dashed var(--am);border-radius:10px;padding:12px 16px;margin-bottom:14px;font-size:13px;color:var(--am);line-height:1.5}
+.chpl strong{font-weight:700}
+
+/* FAQ */
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:28px}
+.fitem{background:#fff;border-radius:12px;padding:22px;border:1px solid var(--br)}
+.fq{font-size:15px;font-weight:600;color:var(--td);margin-bottom:10px}
+.fa{font-size:14px;color:var(--ts);line-height:1.65}
+
+/* FINAL CTA */
+.fcta{background:var(--gd);text-align:center;padding:72px 5vw}
+.fcta h2{color:#fff;margin-bottom:14px}
+.fcta p{color:rgba(255,255,255,0.7);font-size:17px;margin-bottom:32px}
+
+/* FOOTER */
+footer{background:var(--td);padding:28px 5vw;text-align:center}
+.flogo{font-family:var(--fs);font-size:18px;color:#fff;font-weight:700;margin-bottom:6px}
+.ftxt{font-size:13px;color:rgba(255,255,255,0.4)}
+.ftxt a{color:rgba(255,255,255,0.4)}
+
+/* ANIM */
+.anim{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+.anim.in{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nlogo">
+    <div class="nmark">IS</div>
+    <div>
+      <div class="ntext">Info Sana Instituto</div>
+      <div class="nsub">Formación en prevención social</div>
+    </div>
+  </a>
+  <a href="#checkout" class="nbtn">Comprar — $14.000</a>
+</nav>
+
+<!-- HERO -->
+<section style="padding-bottom:0">
+  <div class="si">
+    <div class="hero-wrap" style="padding:0;max-width:none">
+
+      <div>
+        <div class="eyebrow"><span class="eyebrow-dot"></span>Más de 30 profesionales ya lo tienen</div>
+        <h1>La herramienta que tu<br><em>comunidad necesitaba</em></h1>
+        <p class="hsub">Un manual práctico y actualizado para abordar dinámicas de vulnerabilidad social con formación real, metodología probada y herramientas concretas de intervención.</p>
+        <div class="price-row">
+          <span class="pold">$27.000</span>
+          <span class="pnew">$14.000</span>
+        </div>
+        <p class="plabel">Precio de lanzamiento · <strong>Ahorrás $13.000</strong> · o 3 cuotas de $4.667</p>
+        <div style="display:flex;flex-direction:column;align-items:flex-start">
+          <a href="#checkout" class="btn-p">Comprar ahora &#8594;</a>
+          <a href="#contenido" class="btn-s">Ver qué incluye &#8595;</a>
+        </div>
+      </div>
+
+      <div class="hero-img">
+        <div class="cover-card">
+          <div class="cover-inner">
+            <div class="clogo">Info Sana Instituto</div>
+            <div class="cline"></div>
+            <div class="ctitle">Manual de Prevención Integral</div>
+            <div class="csub">Vulnerabilidad social y acción comunitaria</div>
+            <div class="cseal">2025<br>Edición<br>Actualizada</div>
+          </div>
+        </div>
+        <div class="hbadge1"><span class="hbadge1-dot"></span>Entrega inmediata por email</div>
+        <div class="hbadge2">Precio<br>de lanzamiento</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust">
+  <div class="trust-in">
+    <div class="ti">&#128274; Pago seguro con MercadoPago</div>
+    <div class="tsep"></div>
+    <div class="ti">&#128140; Recibís el manual en tu email al instante</div>
+    <div class="tsep"></div>
+    <div class="ti">&#128179; Crédito, débito o hasta 3 cuotas</div>
+    <div class="tsep"></div>
+    <div class="ti">&#128196; PDF descargable, formato universal</div>
+  </div>
+</div>
+
+<!-- QUÉ INCLUYE -->
+<section class="bg-ow" id="contenido">
+  <div class="si">
+    <p class="slabel">Contenido del manual</p>
+    <h2>Todo lo que necesitás<br>para trabajar en terreno</h2>
+    <p class="ssub">El manual fue diseñado con profesionales del campo social. Cada módulo responde a situaciones reales de intervención comunitaria.</p>
+    <div class="cgrid">
+      <div class="ccard anim">
+        <div class="cnum">Módulo 01</div>
+        <div class="ctitle2">Dinámicas de vulnerabilidad social</div>
+        <p class="cdesc">Marco conceptual actualizado para identificar, comprender y categorizar situaciones de vulnerabilidad en contextos comunitarios urbanos y rurales.</p>
+        <span class="ctag">Marco teórico</span>
+      </div>
+      <div class="ccard anim">
+        <div class="cnum">Módulo 02</div>
+        <div class="ctitle2">Herramientas de diagnóstico comunitario</div>
+        <p class="cdesc">Instrumentos prácticos para relevar necesidades, mapear actores y elaborar diagnósticos participativos que sostienen la intervención.</p>
+        <span class="ctag">Herramientas</span>
+      </div>
+      <div class="ccard anim">
+        <div class="cnum">Módulo 03</div>
+        <div class="ctitle2">Estrategias de prevención integral</div>
+        <p class="cdesc">Metodologías de prevención primaria, secundaria y terciaria adaptadas a distintos perfiles de comunidad y recursos disponibles.</p>
+        <span class="ctag">Metodología</span>
+      </div>
+      <div class="ccard anim">
+        <div class="cnum">Módulo 04</div>
+        <div class="ctitle2">Protocolos de intervención en crisis</div>
+        <p class="cdesc">Guías paso a paso para situaciones de urgencia social: violencia intrafamiliar, consumo problemático, situaciones de calle y emergencias habitacionales.</p>
+        <span class="ctag">Protocolos</span>
+      </div>
+      <div class="ccard anim">
+        <div class="cnum">Módulo 05</div>
+        <div class="ctitle2">Redes intersectoriales y trabajo articulado</div>
+        <p class="cdesc">Cómo construir y sostener redes de trabajo con organismos del Estado, OSC y sector privado para amplificar el impacto de la intervención.</p>
+        <span class="ctag">Articulación</span>
+      </div>
+      <div class="ccard anim">
+        <div class="cnum">Módulo 06</div>
+        <div class="ctitle2">Registro, sistematización y evidencia</div>
+        <p class="cdesc">Instrumentos de registro y sistematización de experiencias para construir evidencia local, elaborar informes y sostener la memoria institucional.</p>
+        <span class="ctag">Sistematización</span>
+      </div>
+    </div>
+    <div class="cfoot">
+      <p><strong>+120 páginas</strong> en PDF descargable &middot; Incluye <strong>fichas de trabajo editables</strong> &middot; Actualizaciones gratuitas incluidas</p>
+      <a href="#checkout" class="nbtn">Comprar — $14.000</a>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUIÉN -->
+<section>
+  <div class="si">
+    <p class="slabel">¿Este manual es para mí?</p>
+    <h2>Diseñado para quienes<br>trabajan con comunidades</h2>
+    <p class="ssub">Si tu trabajo involucra acompañar, intervenir o coordinar acciones en contextos de vulnerabilidad, este manual es tu herramienta.</p>
+    <div class="wgrid">
+      <div class="wcard anim">
+        <div class="wicon">&#129309;</div>
+        <div class="wtitle">Trabajadores y trabajadoras sociales</div>
+        <p class="wdesc">Profesionales en terreno que necesitan marcos conceptuales actualizados y protocolos de intervención sólidos para su práctica cotidiana.</p>
+        <p class="wq">"Por fin un material que entiende las complejidades del campo, no solo la teoría."</p>
+      </div>
+      <div class="wcard anim">
+        <div class="wicon">&#128218;</div>
+        <div class="wtitle">Docentes y formadores sociales</div>
+        <p class="wdesc">Educadores que abordan problemáticas sociales y necesitan recursos actualizados, prácticos y pedagógicamente sólidos para sus espacios.</p>
+        <p class="wq">"Lo uso como base para mis talleres. El lenguaje es claro y los casos son muy reales."</p>
+      </div>
+      <div class="wcard anim">
+        <div class="wicon">&#127968;</div>
+        <div class="wtitle">Coordinadores de organizaciones sociales</div>
+        <p class="wdesc">Líderes de ONG y centros comunitarios que necesitan sistematizar su trabajo y fortalecer sus equipos de intervención.</p>
+        <p class="wq">"Nos ayudó a ordenar nuestra práctica y a escribir nuestros primeros protocolos propios."</p>
+      </div>
+      <div class="wcard anim">
+        <div class="wicon">&#127963;</div>
+        <div class="wtitle">Agentes del Estado y gestores públicos</div>
+        <p class="wdesc">Funcionarios y técnicos de áreas sociales municipales o provinciales que diseñan o ejecutan políticas de prevención comunitaria.</p>
+        <p class="wq">"Un recurso que complementa muy bien la formación técnica del sector público."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section class="bg-gd">
+  <div class="si">
+    <div class="thead">
+      <div>
+        <p class="slabel" style="color:rgba(255,255,255,0.5)">Testimonios</p>
+        <h2 style="color:#fff;margin-bottom:0">Lo que dicen quienes<br>ya lo tienen</h2>
+      </div>
+      <div class="tstat"><strong>+30</strong>profesionales ya lo compraron</div>
+    </div>
+    <div class="tgrid">
+      <div class="tcard anim">
+        <div class="tstars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="ttext">"Lo compré en la preventa sin dudarlo. El módulo de diagnóstico comunitario cambió cómo planificamos las intervenciones en mi equipo. Vale muchísimo más de lo que pagué."</p>
+        <div class="tauthor">
+          <div class="tavatar">MC</div>
+          <div><div class="tname">María C.</div><div class="trole">Trabajadora social — Prov. de Buenos Aires</div></div>
+        </div>
+      </div>
+      <div class="tcard anim">
+        <div class="tstars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="ttext">"Llevaba meses buscando algo así. El material sobre vulnerabilidad social es exactamente lo que necesitaba para mis clases de tercer año. Mis alumnos lo agradecen."</p>
+        <div class="tauthor">
+          <div class="tavatar">RG</div>
+          <div><div class="tname">Rodrigo G.</div><div class="trole">Docente universitario — Trabajo Social</div></div>
+        </div>
+      </div>
+      <div class="tcard anim">
+        <div class="tstars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="ttext">"Desde que lo incorporamos en la organización, nuestros registros son más precisos y los informes que mandamos al municipio tienen otro nivel. Muy recomendado."</p>
+        <div class="tauthor">
+          <div class="tavatar">LP</div>
+          <div><div class="tname">Laura P.</div><div class="trole">Coordinadora ONG — Rosario</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING / CHECKOUT -->
+<section class="bg-ow" id="checkout">
+  <div class="si">
+    <p class="slabel">Precio de lanzamiento</p>
+    <h2>Invertí en tu práctica<br>profesional hoy</h2>
+    <p class="ssub">Precio especial por tiempo limitado. Una vez que termine el lanzamiento, el manual vuelve a su valor real de $27.000.</p>
+    <div class="pgrid">
+      <div class="pcard">
+        <div class="ptlabel">&#9889; Precio de lanzamiento</div>
+        <div class="pprow">
+          <span class="ppold">$27.000</span>
+          <span class="ppnew">$14.000</span>
+        </div>
+        <p class="ppinst">o <strong>3 cuotas de $4.667</strong> sin interés con tarjeta de crédito</p>
+        <div class="pdiv"></div>
+        <div style="margin-bottom:24px">
+          <div class="prow"><div class="pcheck">&#10003;</div>Manual completo en PDF (6 módulos, +120 páginas)</div>
+          <div class="prow"><div class="pcheck">&#10003;</div>Fichas de trabajo editables incluidas</div>
+          <div class="prow"><div class="pcheck">&#10003;</div>Entrega inmediata en tu email</div>
+          <div class="prow"><div class="pcheck">&#10003;</div>Actualizaciones futuras sin costo adicional</div>
+          <div class="prow"><div class="pcheck">&#10003;</div>Uso libre en contextos educativos e institucionales</div>
+        </div>
+
+        <!-- ================================================
+             ZONA DE INTEGRACIÓN — MERCADOPAGO
+             Reemplazá el bloque .chpl y el botón .btn-buy
+             con el SDK de MercadoPago Checkout Pro:
+
+             <div id="wallet_container"></div>
+             <script src="https://sdk.mercadopago.com/js/v2"></script>
+             <script>
+               const mp = new MercadoPago('TU_PUBLIC_KEY');
+               mp.bricks().create("wallet", "wallet_container", {
+                 initialization: { preferenceId: "TU_PREFERENCE_ID" }
+               });
+             </script>
+             ================================================ -->
+
+        <div class="chpl">
+          <strong>&#128230; Zona de integración MercadoPago</strong><br>
+          Reemplazá este bloque con el botón oficial de Checkout Pro de MercadoPago para activar el pago real.
+        </div>
+
+        <a href="#" class="btn-buy" onclick="alert('Aquí va el botón de MercadoPago Checkout Pro.');return false">
+          &#128179; Comprar ahora — $14.000
+        </a>
+        <div class="mpnote">&#128274; Pago procesado por MercadoPago &middot; SSL seguro</div>
+        <a href="https://wa.me/541125858437?text=Hola%2C%20quiero%20comprar%20el%20Manual%20de%20Prevenci%C3%B3n%20Integral" class="btn-wa" target="_blank">
+          &#128172; Prefiero consultar por WhatsApp
+        </a>
+      </div>
+
+      <div class="pbens">
+        <div class="brow anim">
+          <div class="bicon">&#9889;</div>
+          <div><div class="btitle">Acceso inmediato</div><p class="bdesc">En el momento que se confirma tu pago, recibís el link de descarga en tu email. Sin esperas, sin procesos manuales.</p></div>
+        </div>
+        <div class="brow anim">
+          <div class="bicon">&#128260;</div>
+          <div><div class="btitle">Actualizaciones incluidas</div><p class="bdesc">El manual se actualiza periódicamente. Las nuevas versiones llegan a tu email sin ningún costo adicional.</p></div>
+        </div>
+        <div class="brow anim">
+          <div class="bicon">&#128247;</div>
+          <div><div class="btitle">Compatible con todos los dispositivos</div><p class="bdesc">El PDF funciona en computadora, tablet y celular. Lo leés donde estás, sin conexión a internet.</p></div>
+        </div>
+        <div class="brow anim">
+          <div class="bicon">&#127963;</div>
+          <div><div class="btitle">Uso institucional libre</div><p class="bdesc">Podés usarlo en clases, talleres, capacitaciones o procesos institucionales sin licencias adicionales.</p></div>
+        </div>
+        <div class="brow anim">
+          <div class="bicon">&#128172;</div>
+          <div><div class="btitle">Soporte por WhatsApp</div><p class="bdesc">¿Tenés alguna duda sobre el contenido? Nuestro equipo responde por WhatsApp en horario de atención.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="si">
+    <p class="slabel">Preguntas frecuentes</p>
+    <h2>Respuestas rápidas</h2>
+    <div class="fgrid">
+      <div class="fitem anim">
+        <p class="fq">¿En qué formato recibo el manual?</p>
+        <p class="fa">En PDF de alta calidad, optimizado para pantalla y para imprimir. Compatible con cualquier lector de PDF en computadora, tablet o celular.</p>
+      </div>
+      <div class="fitem anim">
+        <p class="fq">¿Cuándo recibo el manual después de pagar?</p>
+        <p class="fa">De forma inmediata. En el momento que se confirma el pago, te llega un email con el link de descarga a la dirección que usaste al pagar.</p>
+      </div>
+      <div class="fitem anim">
+        <p class="fq">¿Puedo pagar en cuotas?</p>
+        <p class="fa">Sí. A través de MercadoPago podés pagar con tarjeta de crédito en cuotas. La disponibilidad depende de tu banco y tarjeta.</p>
+      </div>
+      <div class="fitem anim">
+        <p class="fq">¿El manual se actualiza?</p>
+        <p class="fa">Sí. Cuando publicamos nuevas versiones, te avisamos por email y te enviamos la descarga sin cargo. Tu compra incluye todas las actualizaciones futuras.</p>
+      </div>
+      <div class="fitem anim">
+        <p class="fq">¿Puedo usarlo en clases o talleres?</p>
+        <p class="fa">Sí, el manual puede usarse libremente en contextos educativos, formativos e institucionales sin pagar licencias adicionales.</p>
+      </div>
+      <div class="fitem anim">
+        <p class="fq">¿Tienen factura o comprobante?</p>
+        <p class="fa">MercadoPago emite automáticamente un comprobante de pago. Para factura oficial o constancia institucional, escribinos por WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<div class="fcta">
+  <div style="max-width:600px;margin:0 auto">
+    <h2>Tu comunidad no puede<br><em>esperar más</em></h2>
+    <p>Más de 30 profesionales ya están trabajando con este manual. Sumate al lanzamiento antes de que el precio vuelva a $27.000.</p>
+    <a href="#checkout" class="btn-p" style="font-size:18px;padding:18px 40px;display:inline-flex">Comprar ahora — $14.000 &#8594;</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="flogo">Info Sana Instituto</div>
+  <p class="ftxt">Manual de Prevención Integral &middot; Todos los derechos reservados &middot; 2025<br>
+  &#128172; <a href="https://wa.me/541125858437" target="_blank">Consultas por WhatsApp</a></p>
+</footer>
+
+<script>
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); obs.unobserve(e.target); }});
+},{threshold:0.1,rootMargin:'0px 0px -30px 0px'});
+document.querySelectorAll('.anim').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
